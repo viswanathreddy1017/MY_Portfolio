@@ -1,193 +1,139 @@
 export const config = {
     developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        name: "Kasi",
+        fullName: "Kasi Viswanath Chilakala",
+        title: "Software Engineer | .NET & Full Stack Developer",
+        description: "Software Engineer with 5+ years building enterprise applications, backend systems, and data pipelines using C#, .NET Core, SQL Server, Python, and Angular."
     },
     social: {
-        github: "red1-for-hek",
-        email: "redoyanul1234@gmail.com",
-        location: "Bangladesh"
+        github: "viswanathreddy1017",
+        email: "ch.kasiviswanathreddy@gmail.com",
+        location: "St. Louis, Missouri"
     },
     about: {
         title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Bangladesh. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
+        description: "I'm a Software Engineer with 5+ years of experience building enterprise-grade applications, backend systems, and data pipelines. I specialize in C#, .NET Core, ASP.NET, SQL Server, Python, and Angular — delivering scalable solutions across SaaS, higher education, and enterprise software. I hold a Master's in Computer and Information Science from Saint Louis University (GPA: 3.8). Outside work, I enjoy traveling, table tennis, badminton, and roller skating."
     },
     experiences: [
         {
-            position: "Learning Something New",
-            company: "Self-Development",
+            position: "Tech Lead",
+            company: "Saint Louis University",
             period: "2025 - Present",
-            location: "Bangladesh",
-            description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
+            location: "St. Louis, Missouri",
+            description: "Architecting enterprise data platforms using C#, ASP.NET Core 8.0, and RESTful APIs. Leading production support, CI/CD pipelines, and cloud integrations on AWS. Reducing system coupling by 35% and release cycle time by 60%.",
             responsibilities: [
-                "Researching cutting-edge AI and ML technologies",
-                "Experimenting with new frameworks and tools",
-                "Contributing to open-source projects",
-                "Building innovative personal projects"
+                "Architecting component-based enterprise application platforms",
+                "Designing WCF and RESTful service contracts with LINQ to SQL",
+                "Building CI/CD pipelines cutting release cycle time by 60%",
+                "Leading production support and incident management"
             ],
-            technologies: ["Research", "Innovation", "Open Source", "New Tech"]
+            technologies: ["C#", "ASP.NET Core 8.0", "SQL Server", "Python", "AWS", "Angular"]
         },
         {
-            position: "AI Engineer",
-            company: "Freelance & Projects",
-            period: "2025",
-            location: "Bangladesh",
-            description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
+            position: "Application Developer",
+            company: "Excelerate",
+            period: "2024 - 2025",
+            location: "St. Louis, Missouri",
+            description: "Developed stakeholder portals using React and ASP.NET for 200+ enterprise users. Optimized SQL and DB2 queries reducing API latency by 30%. Resolved 12 high-priority production issues across 3 sprint cycles.",
             responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
-                "Developing machine learning models with TensorFlow and PyTorch",
-                "Working with LLMs and transformer architectures",
-                "Creating autonomous AI systems and automation tools"
+                "Developing component-based stakeholder portal with React and ASP.NET",
+                "Optimizing SQL and DB2 queries using LINQ to SQL",
+                "Supporting production batch jobs and scheduling workflows",
+                "Collaborating with Business Systems Analysts on requirements"
             ],
-            technologies: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "AI Agents"]
+            technologies: ["C#", "ASP.NET", "React", "SQL Server", "DB2", "REST APIs"]
         },
         {
-            position: "Full-Stack Developer",
-            company: "Freelance & Projects",
-            period: "2024",
-            location: "Bangladesh",
-            description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
+            position: "Software Engineer",
+            company: "Infor Global Solutions",
+            period: "2022 - 2024",
+            location: "Remote",
+            description: "Contributed to full SDLC of the Infor Solution Wizard enterprise application. Built C# .NET Core backend services with WCF and LINQ to SQL. Achieved 70% reduction in manual QA effort through Selenium automation.",
             responsibilities: [
-                "Developing full-stack web applications using React and Node.js",
-                "Building RESTful APIs and integrating databases",
-                "Creating responsive and interactive user interfaces",
-                "Deploying and maintaining web applications"
+                "Building ASP.NET Core Web API modules with WCF and LINQ to SQL",
+                "Developing Blazor-based internal tooling for client onboarding",
+                "Writing regression test suites using Selenium WebDriver and xUnit",
+                "Tuning SQL and PostgreSQL queries for zero data-consistency incidents"
             ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "Next.js", "TypeScript"]
+            technologies: ["C#", "ASP.NET Core", "WCF", "Blazor", "Angular", "PostgreSQL"]
         },
         {
-            position: "Python Developer",
-            company: "Self-Taught & Projects",
-            period: "2023",
-            location: "Bangladesh",
-            description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
+            position: "Software Engineer",
+            company: "Amistad Technologies",
+            period: "2021 - 2022",
+            location: "Remote",
+            description: "Built stakeholder portals using Angular, WPF, and ASP.NET. Designed RESTful APIs and WCF service integrations in C# and VB.NET. Reduced query execution times by 45% through SQL Server and Oracle optimization.",
             responsibilities: [
-                "Learning Python programming and core concepts",
-                "Building automation scripts and Discord bots",
-                "Exploring data structures and algorithms",
-                "Participating in competitive programming"
+                "Developing WPF desktop applications with XAML-driven interfaces",
+                "Designing RESTful APIs and WCF service integrations",
+                "Optimizing SQL Server and Oracle queries using LINQ to SQL",
+                "Automating operational workflows using Python batch scripts"
             ],
-            technologies: ["Python", "Automation", "Scripting", "Discord.py", "Problem Solving"]
-        },
-        {
-            position: "Graphic Designer",
-            company: "Freelance",
-            period: "2022",
-            location: "Bangladesh",
-            description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
-            responsibilities: [
-                "Designing logos and brand identity materials",
-                "Creating social media graphics and banners",
-                "Working with clients on creative projects",
-                "Learning design principles and visual aesthetics"
-            ],
-            technologies: ["Photoshop", "Illustrator", "Canva", "Figma", "Visual Design"]
-        },
-        {
-            position: "Microsoft Office",
-            company: "Begin Learning",
-            period: "2021",
-            location: "Bangladesh",
-            description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
-            responsibilities: [
-                "Learning Microsoft Word, Excel, and PowerPoint",
-                "Creating documents and presentations",
-                "Understanding basic computer operations",
-                "Building foundational digital skills"
-            ],
-            technologies: ["MS Word", "MS Excel", "MS PowerPoint", "Computer Basics"]
+            technologies: ["C#", "VB.NET", "WPF", "ASP.NET", "Angular", "SQL Server"]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "Drishti",
-            category: "AI / LLM",
-            technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
-            image: "/images/drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali."
+            title: "Appointment Booking App",
+            category: "Full Stack",
+            technologies: "React, Node.js, JavaScript, Netlify",
+            image: "/images/appointment.png",
+            description: "Full-stack web application for scheduling appointments, built with React and Node.js. Features real-time booking, calendar integration, and email notifications."
         },
         {
             id: 2,
-            title: "VoteChain",
-            category: "Blockchain",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
-            image: "/images/votechain.png",
-            description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking."
+            title: "London Bike Rides",
+            category: "Data Analysis",
+            technologies: "Tableau, Python, Pandas, Data Visualization",
+            image: "/images/london-bikes.png",
+            description: "Interactive Tableau dashboard analyzing London bike ride patterns and seasonal trends across millions of trip records."
         },
         {
             id: 3,
-            title: "EIE - Earthquake Impact Estimator",
-            category: "IoT / Hardware",
-            technologies: "Arduino, C++, IoT Sensors, Python, ML, React",
-            image: "/images/eie.png",
-            description: "A practical circuit-based IoT system utilizing Arduino to predict earthquakes before they strike. Integrates hardware sensors for real-time seismic detection and impact estimation."
+            title: "MatchPlay UI/UX",
+            category: "UI/UX Design",
+            technologies: "Figma, Prototyping, User Flows",
+            image: "/images/matchplay.png",
+            description: "End-to-end UI/UX design for a live sports streaming application with complete user flow prototyping and design system."
         },
         {
             id: 4,
-            title: "GameKroy",
-            category: "Full Stack",
-            technologies: "React, Node.js, MongoDB, Express, Stripe, TailwindCSS",
-            image: "/images/gamekroy.png",
-            description: "A full-featured e-commerce platform for gaming products. Includes user authentication, product catalog, shopping cart, secure payments, order tracking, and admin dashboard."
+            title: "Enterprise ETL Pipeline",
+            category: "Backend / Data Engineering",
+            technologies: "C#, SQL Server, SSIS, Python, AWS",
+            image: "/images/etl-pipeline.png",
+            description: "Automated ETL pipeline processing 10M+ records daily with 40% improvement in throughput. Built with C#, SSIS, and AWS cloud integrations."
         },
         {
             id: 5,
-            title: "RedxChess",
-            category: "AI / Game Engine",
-            technologies: "Python, C++, Neural Networks, Bitboards, UCI Protocol",
-            image: "/images/redxchess.png",
-            description: "A high-performance chess engine rated 3640 ELO. Features advanced search algorithms, neural network evaluation, and optimized bitboard representation for lightning-fast move generation."
-        },
-        {
-            id: 6,
-            title: "Floodhub",
-            category: "AI / ML",
-            technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
-            image: "/images/floodhub.png",
-            description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
-        },
-        {
-            id: 7,
-            title: "Phoenix",
-            category: "AI Assistant",
-            technologies: "Python, Speech Recognition, PyAutoGUI, OpenAI API, Tkinter",
-            image: "/images/phoenix.png",
-            description: "A JARVIS-inspired personal AI desktop assistant. Controls system functions, manages tasks, answers queries, automates workflows, and provides voice-activated computing experience."
-        },
-        {
-            id: 8,
-            title: "HekTools",
-            category: "Security / Android",
-            technologies: "Kotlin, Android SDK, Firebase, Python, Encryption",
-            image: "/images/hektools.png",
-            description: "An advanced Android monitoring and security research tool. Features remote device management, activity logging, and encrypted data transmission for security testing purposes."
+            title: "Stakeholder Portal",
+            category: "Full Stack",
+            technologies: "React, ASP.NET Core, SQL Server, REST APIs",
+            image: "/images/portal.png",
+            description: "Enterprise stakeholder portal centralizing operational data and reporting dashboards for 200+ users. Reduced report retrieval time by 35%."
         }
     ],
     contact: {
-        email: "redoyanul1234@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        email: "ch.kasiviswanathreddy@gmail.com",
+        github: "https://github.com/viswanathreddy1017",
+        linkedin: "https://www.linkedin.com/in/kasi-viswanath-reddy-chilakala-886405217/",
+        twitter: "https://twitter.com/",
+        facebook: "https://facebook.com/",
+        instagram: "https://instagram.com/"
     },
     skills: {
         develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
-            details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
-            tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
+            title: ".NET DEVELOPER",
+            description: "Enterprise backend systems & APIs",
+            details: "Building scalable enterprise applications using C#, ASP.NET Core, WCF, WPF, and SQL Server. Specializing in RESTful APIs, microservices, ETL pipelines, and production support.",
+            tools: ["C#", ".NET Core 8.0", "ASP.NET", "WCF", "WPF", "LINQ to SQL", "Entity Framework", "REST APIs", "SQL Server", "Python"]
         },
         design: {
             title: "FULL-STACK",
-            description: "Modern web development & scalable applications",
-            details: "Building responsive and performant web applications using React, Next.js, Node.js, and databases. Creating seamless user experiences with modern UI/UX principles.",
-            tools: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "TailwindCSS", "REST APIs", "Docker", "Git"]
+            description: "Modern web apps & data solutions",
+            details: "Building responsive web applications and data-driven solutions using Angular, React, TypeScript, and cloud platforms. Strong focus on database optimization and scalable architecture.",
+            tools: ["Angular", "React", "TypeScript", "JavaScript", "SQL Server", "PostgreSQL", "DB2", "AWS", "Azure", "Docker"]
         }
     }
 };
-
-
